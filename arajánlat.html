@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árajánlat kérés – ProfiSzaki</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <span class="header__logo-icon">⚡</span>
+                <span class="header__logo-text">Profi<span class="header__logo-accent">Szaki</span></span>
+            </a>
+            <nav class="header__nav">
+                <a href="index.html" class="header__nav-link">Főoldal</a>
+                <a href="index.html#services" class="header__nav-link">Szolgáltatások</a>
+                <a href="arajánlat.html" class="header__nav-btn">Árajánlat</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="quote-hero">
+        <div class="quote-hero__inner">
+            <h1 class="quote-hero__title">Árajánlat kérés</h1>
+            <p class="quote-hero__subtitle">
+                Töltse ki az űrlapot és kollégánk 24 órán belül felveszi Önnel a kapcsolatot.
+            </p>
+        </div>
+    </section>
+
+    <section class="quote-form-section">
+        <div class="quote-form-section__inner">
+            <form class="quote-form" action="#" method="post">
+                <div class="quote-form__row">
+                    <div class="quote-form__field">
+                        <label class="quote-form__label" for="name">Teljes név *</label>
+                        <input class="quote-form__input" type="text" id="name" name="name" placeholder="pl. Nagy János" required>
+                    </div>
+                    <div class="quote-form__field">
+                        <label class="quote-form__label" for="email">E-mail cím *</label>
+                        <input class="quote-form__input" type="email" id="email" name="email" placeholder="pl. janos@email.hu" required>
+                    </div>
+                </div>
+                <div class="quote-form__row">
+                    <div class="quote-form__field">
+                        <label class="quote-form__label" for="phone">Telefonszám *</label>
+                        <input class="quote-form__input" type="tel" id="phone" name="phone" placeholder="pl. +36 30 123 4567" required>
+                    </div>
+                    <div class="quote-form__field">
+                        <label class="quote-form__label" for="service">Szolgáltatás *</label>
+                        <select class="quote-form__input quote-form__select" id="service" name="service" required>
+                            <option value="" disabled selected>Válasszon szolgáltatást...</option>
+                            <option value="villanyszereles">Villanyszerelés</option>
+                            <option value="klímaszereles">Klímaszerelés</option>
+                            <option value="okosotthon">Okosotthon</option>
+                            <option value="napelem">Napelem szerelés</option>
+                            <option value="hoszivattyu">Hőszivattyú</option>
+                            <option value="biztonsagtechnika">Biztonságtechnika</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="quote-form__field quote-form__field--full">
+                    <label class="quote-form__label" for="message">Üzenet</label>
+                    <textarea class="quote-form__input quote-form__textarea" id="message" name="message" rows="5" placeholder="Írja le röviden, milyen munkáról lenne szó..."></textarea>
+                </div>
+                <button class="quote-form__submit" type="submit">Árajánlat küldése</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="footer__text">© 2026 ProfiSzaki – Minden jog fenntartva.</p>
+    </footer>
+
+</body>
+</html>
